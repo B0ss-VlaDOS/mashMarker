@@ -1,0 +1,7 @@
+Options -Indexes
+<FilesMatch "^(config.*|runtime|lib)\.php$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "\.(zip|log|bin|key|bak)$">
+    Require all denied
+</FilesMatch>
